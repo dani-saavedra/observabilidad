@@ -1,0 +1,6 @@
+aws_region     = "us-east-1"
+project_name   = "observability"
+db_password    = "CHANGE_ME"
+
+service_a_image = "ACCOUNT_ID.dkr.ecr.us-east-1.amazonaws.com/observability/service-a:latest"
+service_b_image = "ACCOUNT_ID.dkr.ecr.us-east-1.amazonaws.com/observability/service-b:latest"
